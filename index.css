@@ -134,20 +134,30 @@ details p { max-width: 48rem; }
 dt { font-size: 1.35rem; }
 dd { margin: .6rem 0 0; }
 .skill-tools {
-  display: flex;
-  flex-wrap: wrap;
-  gap: .65rem 1rem;
+  display: grid;
+  gap: .6rem;
   margin: 1rem 0;
   padding: 0;
   list-style: none;
 }
-.skill-tools li { display: inline-flex; align-items: center; gap: .4rem; }
+.skill-tools li { display: grid; grid-template-columns: 2rem 1fr; align-items: center; gap: .65rem; }
 .skill-tools img {
-  width: 2.25rem;
-  height: 2.25rem;
+  width: 1.85rem;
+  height: 1.85rem;
+  justify-self: center;
   object-fit: contain;
   filter: grayscale(1) brightness(.65) invert(1) sepia(1) saturate(3) hue-rotate(215deg);
 }
+.dotnet-badge {
+  display: grid;
+  place-items: center;
+  justify-self: center;
+  width: 1.95rem;
+  height: 2rem;
+  background: var(--accent);
+  clip-path: polygon(50% 0, 96% 25%, 96% 75%, 50% 100%, 4% 75%, 4% 25%);
+}
+.dotnet-badge img { width: 1.45rem; height: 1.45rem; filter: brightness(0); }
 .about { display: grid; grid-template-columns: 1fr 1.6fr; gap: clamp(2rem, 6vw, 5rem); align-items: center; }
 #contact a { overflow-wrap: anywhere; min-width: 0; }
 footer { color: var(--muted); font-size: .95rem; }
