@@ -1,209 +1,123 @@
-<!DOCTYPE html>
-<html lang="pt-br">
-
+<!doctype html>
+<html lang="pt-BR">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <link rel="shortcut icon" type="image/png" href="./images/MyerLogo2.0.png" />
-
-  <title>
-    Meu Portfólio
-  </title>
-
-  <meta name="description" content="Desenvolvedor C# BackEnd, estudante de Análise e Desenvolvimento de Sistemas, apaixonado por tecnologia e inovação.">
-  <meta name="keywords" content="Matheus Andrade Pompermayer, Desenvolvedor C#, .NET, ASP.NET, Microsoft SQL Server, HTML, CSS, JavaScript, C++, programação embarcada" />
-  <link rel="stylesheet" href="index.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfólio de Matheus Andrade Pompermayer. APIs em ASP.NET Core, automações para engenharia e partidas multiplayer em C#.">
+  <title>Matheus Andrade Pompermayer · Desenvolvedor Back-End .NET</title>
+  <link rel="icon" href="images/MyerLogo2.0.png">
+  <link rel="stylesheet" href="index.css">
 </head>
-
-<body>
-  <header class="header" role="banner" id="top">
-    <div class="row">
-      <nav class="nav" role="navigation">
-        <ul class="nav__items">
-          <li class="nav__item"><a href="#work" class="nav__link">Projetos</a></li>
-          <li class="nav__item"><a href="#clients" class="nav__link">Habilidades</a></li>
-          <li class="nav__item">
-            <a href="#about" class="nav__link">Sobre Mim</a>
-          </li>
-          <li class="nav__item">
-            <a href="#contact" class="nav__link">Contato</a>
-          </li>
-        </ul>
+<body id="top">
+  <a class="skip" href="#work">Pular para os projetos</a>
+  <header class="masthead">
+    <div class="wrap">
+      <nav aria-label="Principal">
+        <a class="signature" href="#top">Matheus Andrade<span>.</span></a>
+        <div class="links">
+          <a href="#work">Projetos</a>
+          <a href="#clients">Habilidades</a>
+          <a href="#about">Sobre mim</a>
+          <a href="#contact">Contato</a>
+        </div>
       </nav>
-    </div>
-    <div class="header__text-box row">
-      <div class="header__text">
-        <h1 class="heading-primary">
-          <span>Matheus Andrade Pompermayer</span>
-        </h1>
-        <p>Desenvolvedor Back-End C#</p>
-        <a href="#contact" class="btn btn--pink">Entre em Contato</a>
+      <div class="intro">
+        <p class="category">Matheus Andrade Pompermayer</p>
+        <h1>Desenvolvedor<br>Back-End <span>.NET</span></h1>
+        <p>Escrevo APIs em C# e ferramentas que automatizam o trabalho de engenharia, da revisão de desenhos à geração de planilhas.</p>
+        <div class="links">
+          <a class="primary" href="#work">Ver projetos</a>
+          <a href="https://github.com/MatheusAndrade07">GitHub</a>
+          <a href="https://www.linkedin.com/in/matheus-andrade-pompermayer-88a560289/">LinkedIn</a>
+        </div>
       </div>
     </div>
   </header>
-
-  <main role="main">
-    <section class="work" id="work">
-      <div class="row">
-        <h2>Meus Projetos</h2>
-        <div class="work__boxes">
-          <div class="work__box">
-            <div class="work__text">
-              <h3>MetalCoinAPI</h3>
-              <p>
-                Um projeto de API em Swagger.
-              </p>
-              <ul class="work__list">
-                <li>C#</li>
-                <li>.Net</li>
-                <li>Microsoft SQL Server</li>
-                <li>ASP.NET Core</li>
-                <li>HTML</li>
-                <li>CSS</li>
-                <li>Blazor</li>
-                <li>Entity Framework</li>                
-              </ul>
-              <div class="work__links">                
-                <a href="https://github.com/MatheusAndrade07/MetalCoinAPI" title="View Source Code" target="_blank">
-                  <img src="./images/github.svg" class="work__code" alt="GitHub">
-                </a>
-              </div>
-            </div>
-            <div class="work__image-box">
-              <img src="./images/MetalCoinAPILogo.png" class="work__image" alt="Project 1" />
-            </div>
-          </div>
-          <div class="work__box">
-            <div class="work__text">
-              <h3>iSchool</h3>
-              <p>
-                Um sistema de gerenciamento de turmas e atividades com ênfase no Back-End.
-              </p>
-              <ul class="work__list">
-                <li>C#</li>
-                <li>.Net</li>
-                <li>Microsoft SQL Server</li>
-                <li>Windows Forms</li> 
-                <li>Dapper</li>                                         
-              </ul>
-              <div class="work__links">                
-                <a href="https://github.com/MatheusAndrade07/ISchool" target="_blank">
-                  <img src="./images/github.svg" class="work__code" title="View Source Code" alt="GitHub">
-                </a>
-              </div>
-            </div>
-            <div class="work__image-box">
-              <img src="./images/iSchoollogo.png" class="work__image" alt="Project 1" />
-            </div>
-          </div>
-          <div class="work__box">
-            <div class="work__text">
-              <h3>TransLog API</h3>
-              <p>
-                Uma API para calcular frete.
-              </p>
-              <ul class="work__list">
-                <li>C#</li>
-                <li>.Net</li>                
-                <li>Blazor</li> 
-                <li>Entity Framework</li>
-                <li>HTML</li>
-                <li>CSS</li>
-              </ul>
-              <div class="work__links">                
-                <a href="https://github.com/MatheusAndrade07/TransLogAPI" target="_blank">
-                  <img src="./images/github.svg" class="work__code" title="View Source Code" alt="GitHub">
-                </a>
-              </div>
-            </div>
-            <div class="work__image-box">
-              <img src="./images/TransLogAPILogo.png" class="work__image" alt="Project 1" />
-            </div>
-          </div>                         
-          </div>
-        </div>
+  <main class="wrap">
+    <section id="work">
+      <h2>Projetos selecionados</h2>
+      <div class="projects">
+        <article class="project">
+          <p class="category">Desenhos técnicos</p>
+          <h3>Revisões Técnicas</h3>
+          <p>API para acompanhar qual versão de um desenho está aprovada. Projetistas enviam revisões e revisores registram a decisão. Uma revisão rejeitada preserva a última versão aprovada.</p>
+          <ul class="tags" aria-label="Tecnologias e práticas">
+            <li>ASP.NET Core</li>
+            <li>EF Core</li>
+            <li>SQL Server</li>
+            <li>JWT</li>
+          </ul>
+        </article>
+        <article class="project">
+          <p class="category">Automação CAD</p>
+          <h3>Purge</h3>
+          <p>Extensão para AutoCAD que identifica furos duplicados em desenhos. A comparação considera a posição dos blocos e as exceções para tipos de furo que admitem repetição.</p>
+          <ul class="tags" aria-label="Tecnologias e práticas">
+            <li>C#</li>
+            <li>AutoCAD .NET API</li>
+            <li>Testes de regressão</li>
+          </ul>
+        </article>
+        <article class="project">
+          <p class="category">Dados de engenharia</p>
+          <h3>Reações de Fundação</h3>
+          <p>Aplicação desktop que importa reações de apoio em XML, organiza os nós de cada torre e gera uma planilha Excel com os resultados por hipótese de carga.</p>
+          <ul class="tags" aria-label="Tecnologias e práticas">
+            <li>Windows Forms</li>
+            <li>XML</li>
+            <li>Excel</li>
+          </ul>
+        </article>
+        <article class="project">
+          <p class="category">Jogos multiplayer</p>
+          <h3>Partidas em Turnos</h3>
+          <p>Dois jogadores compartilham uma sala de jogo da velha. O servidor valida de quem é a vez, salva o tabuleiro e avisa os clientes quando uma jogada é aceita.</p>
+          <ul class="tags" aria-label="Tecnologias e práticas">
+            <li>SignalR</li>
+            <li>SQL Server</li>
+            <li>Docker Compose</li>
+          </ul>
+        </article>
+      </div>
+      <details>
+        <summary>Projeto em reformulação · Bot de plantão</summary>
+        <p>Criei o bot para uma equipe que compartilhava listas de materiais de torres em Excel pelo OneDrive. Ele organizava os canais das listas e ajudava a combinar quem estava editando cada arquivo.</p>
+        <p>A versão atual oferece reservas e chamados no Discord. A organização automática dos canais faz parte da reformulação planejada.</p>
+      </details>
+      <details>
+        <summary>Projetos anteriores</summary>
+        <ul class="archive">
+          <li><a href="https://github.com/MatheusAndrade07/ISchool">iSchool</a> · Gestão de turmas e atividades com Windows Forms e Dapper.</li>
+          <li><a href="https://github.com/MatheusAndrade07/TransLogAPI">TransLog API</a> · Cálculo de frete.</li>
+          <li><a href="https://github.com/MatheusAndrade07/MetalCoinAPI">MetalCoinAPI</a> · Projeto de estudo em ASP.NET Core.</li>
+        </ul>
+      </details>
+    </section>
+    <section id="clients">
+      <h2>Habilidades</h2>
+      <dl class="skills">
+        <div><dt>Desenvolvimento</dt><dd>C#, .NET, ASP.NET Core, APIs REST e Windows Forms.</dd></div>
+        <div><dt>Dados e qualidade</dt><dd>SQL Server, Entity Framework Core, testes unitários e de integração.</dd></div>
+        <div><dt>Versionamento e entrega</dt><dd>Git e GitHub no desenvolvimento. Prática inicial com Docker Compose e integração contínua no GitHub Actions.</dd></div>
+      </dl>
+    </section>
+    <section id="about" class="about">
+      <img src="images/SobreMimFundo.png" alt="Matheus Andrade Pompermayer" loading="lazy">
+      <div>
+        <h2>Sobre mim</h2>
+        <p>Sou técnico em Desenvolvimento de Sistemas pelo SENAI. Trabalhando com equipes de engenharia, desenvolvi ferramentas em C# para tarefas que antes dependiam da conferência de desenhos e do preenchimento manual de planilhas.</p>
+        <p>Nos meus projetos pessoais, também exploro o que acontece quando várias pessoas usam o mesmo sistema, como dois jogadores tentando atualizar um tabuleiro ou uma equipe consultando a revisão vigente de um desenho.</p>
       </div>
     </section>
-
-    <section class="client" id="clients">
-      <div class="row">
-        <h2>Habilidades</h2>
-        <div class="client__logos">
-          <img src="./images/CsharpLogo.png" class="client__logo" alt="C#" />
-          <img src="./images/dotneticon.svg" class="client__logo" alt=".NET" />
-          <img src="./images/AspNetCoreIcon.png" class="client__logo" alt="ASP.NET Core" />
-          <img src="./images/AspNet.png" class="client__logo" alt="ASP.NET" />
-          <img src="./images/microsoft-sql-server-seeklogo.svg" class="client__logo" alt="Microsoft SQL Server" />
-          <img src="./images/git2.svg" class="client__logo" alt="Git" />
-          <img src="./images/Azure Devops.png" class="client__logo" alt="Azure DevOps" />
-          <img src="./images/github-logo.png" class="client__logo" alt="GitHub" />
-          <img src="./images/Jira.png" class="client__logo" alt="Jira" />
-        </div>
-      </div>
-    </section>
-
-    <section class="about" id="about">
-      <div class="row">
-        <h2>Sobre Mim</h2>
-        <div class="about__content">
-          <div class="about__text">
-            <p>
-              Olá! Tenho 19 anos e sou apaixonado por tecnologia e inovação desde pequeno. 
-              Sou formado como Técnico em Desenvolvimento de Sistemas pelo SENAI e atualmente 
-              estou cursando Ciência da Computação.
-            </p>
-            <p>
-              Durante minha trajetória, desenvolvi habilidades em C#, .NET, ASP.NET e Microsoft SQL Server, 
-              e adquiri conhecimentos básicos em C/C++ por meio de programação embarcada. 
-              lém disso, estou explorando novas tecnologias no Acurso superior.
-            </p>            
-            <a href="Curriculo1.0.pdf" class="btn" target="_blank">Meu Currículo</a>
-          </div>
-
-          <div class="about__photo-container">
-            <img class="about__photo" src="./images/SobreMimFundo.png" alt="" />
-          </div>
-        </div>
+    <section id="contact">
+      <h2>Vamos conversar?</h2>
+      <p>Tenho interesse em oportunidades de desenvolvimento Back-End .NET, incluindo APIs web, automação e jogos.</p>
+      <div class="links">
+        <a href="mailto:matheusandradepompermayer07@gmail.com">matheusandradepompermayer07@gmail.com</a>
+        <a href="https://www.linkedin.com/in/matheus-andrade-pompermayer-88a560289/">LinkedIn</a>
       </div>
     </section>
   </main>
-
-  <section class="contact" id="contact">
-    <div class="row">
-      <h2>Entre em contato</h2>
-      <div class="contact__info">
-        <p>
-          Procurando por um desenvolvedor Back-End especializado em C# para desenvolver aplicações Web e Desktop rápidos e eficientes?
-          Ou mesmo para consultoria e suporte, estou aqui para ajudar! Sinta-se à vontade para entrar em contato com suas perguntas,
-          sugestões ou apenas para dizer "Oi". Responderei o mais rápido possível. O melhor meio de me contatar é por e-mail.
-        </p>
-        <a href="mailto:matheusandradepompermayer07@gmail.com" class="btn">matheusandradepompermayer07@gmail.com</a>
-      </div>
-    </div>
-  </section>
-
-  <footer role="contentinfo" class="footer">
-    <div class="row">
-      <ul class="footer__social-links">
-        <li class="footer__social-link-item">
-          <a href="https://github.com/MatheusAndrade07" title="Link to Github Profile" target="_blank">
-            <img src="./images/github.svg" class="footer__social-image" alt="Github">
-          </a>
-        </li>
-        
-        <li class="footer__social-link-item">
-          <a href="https://www.linkedin.com/in/matheus-andrade-pompermayer-88a560289/" target="_blank">
-            <img src="./images/linkedin.svg" title="Link to Linkedin Profile" class="footer__social-image" alt="Linkedin">
-          </a>
-        </li>
-      </ul>
-    </div>
-  </footer>
-
-  <a href="#top" class="back-to-top" title="Voltar ao topo">
-    <img src="./images/arrow-up.svg" alt="Voltar ao topo" class="back-to-top__image"/>
-  </a>
-  <script src="./index.js"></script>
+  <footer class="wrap"><span>Matheus Andrade Pompermayer</span><a href="#top">Voltar ao topo</a></footer>
 </body>
-
 </html>
