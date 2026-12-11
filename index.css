@@ -133,6 +133,21 @@ details p { max-width: 48rem; }
 .skills { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: 2rem; margin: 0; }
 dt { font-size: 1.35rem; }
 dd { margin: .6rem 0 0; }
+.skill-tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .65rem 1rem;
+  margin: 1rem 0;
+  padding: 0;
+  list-style: none;
+}
+.skill-tools li { display: inline-flex; align-items: center; gap: .4rem; }
+.skill-tools img {
+  width: 2.25rem;
+  height: 2.25rem;
+  object-fit: contain;
+  filter: grayscale(1) brightness(.65) invert(1) sepia(1) saturate(3) hue-rotate(215deg);
+}
 .about { display: grid; grid-template-columns: 1fr 1.6fr; gap: clamp(2rem, 6vw, 5rem); align-items: center; }
 #contact a { overflow-wrap: anywhere; min-width: 0; }
 footer { color: var(--muted); font-size: .95rem; }
